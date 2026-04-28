@@ -1,2 +1,2 @@
-# C-lculos_Eletricos
+# Calculos_Eletricos
 Aplicativo cálculos elétricos
